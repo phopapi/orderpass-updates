@@ -1,2 +1,2 @@
-94 0.94 f759aa51ff72ff8682ebdb0f2a982500c6ac483e685b75540867d9dbfb65e3e3
-0.94: OLED burn-in saver during open hours too — dimmed, drifting "Ready" + today count after 5 min idle; drops instantly on any order, alert, or touch. Closed-hours saver unchanged.
+95 0.95 a9c20fdc0a2305396e55644c2ab2c85c935c369c4f9d36fe1d8d211d53e213df
+0.95: Return pill no longer flashes on a delivery app with no open orders (any app). Fixed the Printed-today line wrapping vertically.
