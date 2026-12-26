@@ -1,5 +1,3 @@
-80 0.80 3dd817dbceb5e176d4628a8fb13c4e5eda07074aa73990d776d19ae3c06679eb
-What's new in 0.80:
-• OrderPass answers DoorDash's holiday "Are you still open?" prompt by pressing keep-open, so the store isn't auto-deactivated. If it can't, it alerts staff to open DoorDash.
-• It never taps store pause / deactivate controls.
-• Includes 0.79: read-from-top fix, Skip delivery moves, courier line wording.
+81 0.81 8a9aac2cfbfaa75322e6d6529cfd2e2b1e3a270874966963ed98ddf3746f4ea8
+What's new in 0.81:
+• Out-for-delivery orders no longer show the kitchen "min left" countdown.
