@@ -1,2 +1,2 @@
-97 0.97 070ff93a028733f9b588d0ffc7ee56aa474ac8c94fc0ac4df4b1a44b79656cf9
-0.97: Fixed the Printer status showing blank (green text on green). Connected is now white, Disconnected red.
+98 0.98 db5b4862e4621ebf133394c508c24761facfb63ac0171df5cffca3757f7d3aca
+0.98: Countdown rings (transfer to OrderPass, auto-peek) now count down and finish even when the tablet has system animations turned off.
