@@ -1,6 +1,5 @@
-76 0.76 b9d7b0a263b9fc0533bf3a7ca4037ef3c50c48ad3dd6ffc39349e576c39d865f
-What's new in 0.76:
-• Nu Saigon logo shows on the main screen, centered.
-• Leave the store name blank to show just the logo, bigger.
-• Update prompt now lists what's new, with Install or Later.
-• Skip ticket no longer warns "0 items" when the count isn't shown.
+78 0.78 8e1c86b44ca1951cee770f0b4677f39320bdaa2270593d10cdb71957fb51adc6
+What's new in 0.78:
+• Skip orders move to "Out for delivery" when they reach Skip's Being Delivered list.
+• Skip orders move to Order history once they leave the list after being delivered.
+• Skip's "Prior Jobs" now shows as "Waiting for courier".
