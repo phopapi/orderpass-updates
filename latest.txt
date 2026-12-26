@@ -1,2 +1,2 @@
-93 0.93 c68067345c2ed094f99255a9f01fc17b02c5565185075a78fee49cd8f825f24d
-0.93: Printed-today tally on the Ready screen. Return pill no longer flashes while a delivery app is loading/redrawing.
+94 0.94 f759aa51ff72ff8682ebdb0f2a982500c6ac483e685b75540867d9dbfb65e3e3
+0.94: OLED burn-in saver during open hours too — dimmed, drifting "Ready" + today count after 5 min idle; drops instantly on any order, alert, or touch. Closed-hours saver unchanged.
