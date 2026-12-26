@@ -1,2 +1,2 @@
-100 1.0.0 a2091e60916da7f157252c33c1e9e370ec0cdb41c93785a0312592a32ec94777
-1.0.0: Tiled Setup + first-time wizard. Closed button parks the tablet off-duty. Polished new-order, cancelled and warning screens with app logos. Flashing alerts can be turned off (epilepsy-safe). Return timer pauses while the screen is off and while Closed. Neutral screensaver for non-Nu Saigon stores. Centered Ready/Closed. App pills show only added apps, on one line, with a greyed iOrder placeholder.
+101 1.0.1 0c1d944d1c472ac7eb6c295f5cd2248659e660c23d2fa241f6afbbae17a80eab
+1.0.1: iOrders pill now shows the iOrders logo (still a greyed placeholder until the reader is built).
