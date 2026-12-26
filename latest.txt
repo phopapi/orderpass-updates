@@ -1,5 +1,5 @@
-79 0.79 31a6354bd98ef31d7492a2ddad817e34e1278cbfc2c2f8871b3b961922bef542
-What's new in 0.79:
-• Skip orders move to "Out for delivery", then Order history, from Skip's Being Delivered list.
-• Courier line reads "Courier not assigned - Waiting for courier", then "Name - Being delivered".
-• Long orders are read from the top first, so the first item is no longer missed.
+80 0.80 3dd817dbceb5e176d4628a8fb13c4e5eda07074aa73990d776d19ae3c06679eb
+What's new in 0.80:
+• OrderPass answers DoorDash's holiday "Are you still open?" prompt by pressing keep-open, so the store isn't auto-deactivated. If it can't, it alerts staff to open DoorDash.
+• It never taps store pause / deactivate controls.
+• Includes 0.79: read-from-top fix, Skip delivery moves, courier line wording.
