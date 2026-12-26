@@ -1,2 +1,2 @@
-101 1.0.1 0c1d944d1c472ac7eb6c295f5cd2248659e660c23d2fa241f6afbbae17a80eab
-1.0.1: iOrders pill now shows the iOrders logo (still a greyed placeholder until the reader is built).
+110 1.1.0 62dd46ae1175ff6b692def220645793396168e95f64c4db40c654723a1c3e7c3
+1.1.0: Setup PIN lock. System check screen (live status of reading, printer, notifications, permissions, battery, auto-peek, hours). Auto-open at the start of business hours (clears a forgotten Closed) and auto-park at close. Optional solid full-screen cover that hides app-switching during auto-peek.
