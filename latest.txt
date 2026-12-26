@@ -1,2 +1,2 @@
-122 1.2.2 9901d2d416819f4dbd75647c3057567af0568ae4cef6fcd413a2055d78aff7dd
+123 1.2.3 ed97de33564a51eed2afb13fa4f1e96755edb5d4d0c8864d69414e509730fad2
 1.1.1: Silent return option — hides the countdown pill and transfers to OrderPass with no pill or Extend (a touch still resets it).
