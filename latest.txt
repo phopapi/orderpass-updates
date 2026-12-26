@@ -1,1 +1,6 @@
-75 0.75 79a600abd3ccc4e003a39ea1565e67a106b99b21f2bafab1f78569c74274b10a
+76 0.76 b9d7b0a263b9fc0533bf3a7ca4037ef3c50c48ad3dd6ffc39349e576c39d865f
+What's new in 0.76:
+• Nu Saigon logo shows on the main screen, centered.
+• Leave the store name blank to show just the logo, bigger.
+• Update prompt now lists what's new, with Install or Later.
+• Skip ticket no longer warns "0 items" when the count isn't shown.
