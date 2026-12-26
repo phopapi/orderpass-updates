@@ -1,3 +1,2 @@
-90 0.90 37b29a6134d05a3780f0370ba1d11a76a11bee9b3978d10df00c789fdff4667c
-What's new in 0.90:
-• A Skip order that leaves Skip's list now moves to Order history even if an "out for delivery" courier was never read, so auto-peek stops checking Skip when there are no orders.
+91 0.91 ff540185b76f6fe2f245a3bb5c5386981c3e670ad8b7ebddb861e067b4a81d81
+0.91: Return-countdown pill no longer flashes during auto-peek.
