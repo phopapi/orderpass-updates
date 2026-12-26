@@ -1,3 +1,2 @@
-92 0.92 201d244154d231f11dfe5ad6180c4b8eeb42992720e27f606711f94de550bace
-0.91: Return-countdown pill no longer flashes during auto-peek.
-0.92: Alerts you if a delivery app shows your store closed/paused during open hours (set hours in Setup).
+93 0.93 c68067345c2ed094f99255a9f01fc17b02c5565185075a78fee49cd8f825f24d
+0.93: Printed-today tally on the Ready screen. Return pill no longer flashes while a delivery app is loading/redrawing.
