@@ -1,2 +1,2 @@
-99 0.99 9c05d080e7c55a58bb01fe4e6169949cc8746967ba0cb758b4c3510454982f22
-0.99: Redesigned Setup as tiles + a first-time setup wizard. New "Closed" button parks the tablet off-duty (pauses auto-transfer and auto-peek). Polished new-order, cancelled and warning screens with app logos. Flashing alerts can be turned off (epilepsy-safe, solid colour). Return timer no longer transfers while the screen is off.
+100 1.0.0 a2091e60916da7f157252c33c1e9e370ec0cdb41c93785a0312592a32ec94777
+1.0.0: Tiled Setup + first-time wizard. Closed button parks the tablet off-duty. Polished new-order, cancelled and warning screens with app logos. Flashing alerts can be turned off (epilepsy-safe). Return timer pauses while the screen is off and while Closed. Neutral screensaver for non-Nu Saigon stores. Centered Ready/Closed. App pills show only added apps, on one line, with a greyed iOrder placeholder.
