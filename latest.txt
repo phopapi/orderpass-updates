@@ -1,4 +1,3 @@
-89 0.89 ca4c26158a811243d67dc776c10d7a9f5d4159c59b008d70d4ba51268ac974ad
-What's new in 0.89:
-• Fixed the return pill flashing (OrderPass's own overlays no longer counted as it being in front).
-• Includes the transfer-at-zero fix.
+90 0.90 37b29a6134d05a3780f0370ba1d11a76a11bee9b3978d10df00c789fdff4667c
+What's new in 0.90:
+• A Skip order that leaves Skip's list now moves to Order history even if an "out for delivery" courier was never read, so auto-peek stops checking Skip when there are no orders.
