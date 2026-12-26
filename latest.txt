@@ -1,2 +1,2 @@
-95 0.95 a9c20fdc0a2305396e55644c2ab2c85c935c369c4f9d36fe1d8d211d53e213df
-0.95: Return pill no longer flashes on a delivery app with no open orders (any app). Fixed the Printed-today line wrapping vertically.
+96 0.96 fbd6a476f343f6c4ba0b570de3b3f2f99036c74d0e7f4ddb5cf27759af4f2ab9
+0.96: Ready screen banner — Printer line now green Connected / red Disconnected; rows are Printer, Waiting to print, Total Printed, App version.
