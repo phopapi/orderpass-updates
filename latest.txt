@@ -1,3 +1,4 @@
-86 0.86 ba8e0fc5463f331d6e4f61be018c4390e4466f84977989cc5696647309df70ee
-What's new in 0.86:
-• On the "Transferring to OrderPass" countdown, any tap now keeps you on the delivery app (Extend), not just the small pill.
+87 0.87 6ea6d36ded87ca8628bc4fde52457c255817355d3d7c36b55e1b654e60deed32
+What's new in 0.87:
+• Auto-return now brings OrderPass back from ANY screen you leave it on (not just the delivery apps), once untouched.
+• Extend keeps you on the current screen (any tap).
