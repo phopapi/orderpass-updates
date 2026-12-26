@@ -1,5 +1,5 @@
-78 0.78 8e1c86b44ca1951cee770f0b4677f39320bdaa2270593d10cdb71957fb51adc6
-What's new in 0.78:
-• Skip orders move to "Out for delivery" when they reach Skip's Being Delivered list.
-• Skip orders move to Order history once they leave the list after being delivered.
-• Skip's "Prior Jobs" now shows as "Waiting for courier".
+79 0.79 31a6354bd98ef31d7492a2ddad817e34e1278cbfc2c2f8871b3b961922bef542
+What's new in 0.79:
+• Skip orders move to "Out for delivery", then Order history, from Skip's Being Delivered list.
+• Courier line reads "Courier not assigned - Waiting for courier", then "Name - Being delivered".
+• Long orders are read from the top first, so the first item is no longer missed.
