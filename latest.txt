@@ -1,2 +1,2 @@
-96 0.96 fbd6a476f343f6c4ba0b570de3b3f2f99036c74d0e7f4ddb5cf27759af4f2ab9
-0.96: Ready screen banner — Printer line now green Connected / red Disconnected; rows are Printer, Waiting to print, Total Printed, App version.
+97 0.97 070ff93a028733f9b588d0ffc7ee56aa474ac8c94fc0ac4df4b1a44b79656cf9
+0.97: Fixed the Printer status showing blank (green text on green). Connected is now white, Disconnected red.
