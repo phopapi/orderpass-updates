@@ -1,3 +1,3 @@
-84 0.84 259f92e22728fb8dfc4396c93ee56ebdbe3ebccee961484efd820c07654fb524
-What's new in 0.84:
-• A lone Skip order now moves to Order history after it is delivered and leaves Skip's list (empty-list case fixed).
+85 0.85 b20642accf96d9a929dc9242b24a8eac0075b9bf8271f77838a6d167a0c00312
+What's new in 0.85:
+• Dropped the DoorDash "Open each item for choices and notes" warning: a full read already captures choices and note boxes, so it was mostly a false alarm.
