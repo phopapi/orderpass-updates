@@ -1,4 +1,4 @@
-88 0.88 cb664bd83dbd3606c18a89ee72e17decb7e817717d6a49c7bedd7781aa6efac8
-What's new in 0.88:
-• Fixed: the "Transferring to OrderPass" countdown now actually switches back at zero (Android was blocking the background launch).
-• Auto-return works from any screen; Extend on any tap.
+89 0.89 ca4c26158a811243d67dc776c10d7a9f5d4159c59b008d70d4ba51268ac974ad
+What's new in 0.89:
+• Fixed the return pill flashing (OrderPass's own overlays no longer counted as it being in front).
+• Includes the transfer-at-zero fix.
