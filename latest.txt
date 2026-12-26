@@ -1,2 +1,2 @@
-98 0.98 db5b4862e4621ebf133394c508c24761facfb63ac0171df5cffca3757f7d3aca
-0.98: Countdown rings (transfer to OrderPass, auto-peek) now count down and finish even when the tablet has system animations turned off.
+99 0.99 9c05d080e7c55a58bb01fe4e6169949cc8746967ba0cb758b4c3510454982f22
+0.99: Redesigned Setup as tiles + a first-time setup wizard. New "Closed" button parks the tablet off-duty (pauses auto-transfer and auto-peek). Polished new-order, cancelled and warning screens with app logos. Flashing alerts can be turned off (epilepsy-safe, solid colour). Return timer no longer transfers while the screen is off.
